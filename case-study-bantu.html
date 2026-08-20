@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BANTU AI Voice Assistant | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .case-shell {
+        width: min(1100px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 40px 0 80px;
+      }
+
+      .case-header {
+        padding-top: 30px;
+      }
+
+      .back-link {
+        display: inline-flex;
+        color: var(--cyan);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-size: 0.72rem;
+        margin-bottom: 20px;
+      }
+
+      .case-hero {
+        padding: 28px;
+        border: 1px solid var(--line);
+        border-radius: 26px;
+        background: linear-gradient(180deg, rgba(18, 27, 42, 0.95), rgba(11, 17, 26, 0.85));
+        box-shadow: var(--shadow);
+      }
+
+      .case-hero h1 {
+        margin: 12px 0 14px;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: clamp(2.5rem, 5vw, 5rem);
+        letter-spacing: -0.06em;
+        line-height: 0.96;
+      }
+
+      .case-summary {
+        max-width: 760px;
+        color: var(--muted);
+        font-size: 1.06rem;
+      }
+
+      .case-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        margin-top: 30px;
+      }
+
+      .case-panel {
+        padding: 28px;
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        background: rgba(14, 21, 31, 0.82);
+      }
+
+      .case-panel h2 {
+        margin-bottom: 14px;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: clamp(1.6rem, 3vw, 2.4rem);
+      }
+
+      .case-panel p,
+      .case-panel li {
+        color: var(--muted);
+      }
+
+      .case-panel ul {
+        margin: 14px 0 0;
+        padding-left: 18px;
+      }
+
+      .process-steps {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        margin-top: 24px;
+      }
+
+      .step-item {
+        padding: 18px;
+        border: 1px solid rgba(99, 230, 255, 0.17);
+        background: rgba(99, 230, 255, 0.03);
+        border-radius: 18px;
+      }
+
+      .step-item strong {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--cyan);
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        font-size: 0.72rem;
+      }
+
+      .showcase-box {
+        margin-top: 24px;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        overflow: hidden;
+        background: linear-gradient(135deg, rgba(99, 230, 255, 0.08), rgba(139, 92, 246, 0.08));
+      }
+
+      .showcase-box .visual {
+        min-height: 220px;
+        display: grid;
+        place-items: center;
+        position: relative;
+      }
+
+      .showcase-box .visual::before,
+      .showcase-box .visual::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(12px);
+      }
+
+      .showcase-box .visual::before {
+        width: 180px;
+        height: 180px;
+        background: rgba(99, 230, 255, 0.12);
+      }
+
+      .showcase-box .visual::after {
+        width: 220px;
+        height: 220px;
+        background: rgba(139, 92, 246, 0.12);
+      }
+
+      .showcase-label {
+        position: relative;
+        z-index: 1;
+        padding: 0.8rem 1rem;
+        border-radius: 999px;
+        background: rgba(11, 16, 25, 0.8);
+        border: 1px solid rgba(99, 230, 255, 0.18);
+        color: var(--cyan);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-size: 0.68rem;
+      }
+
+      @media (max-width: 820px) {
+        .case-layout,
+        .process-steps {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <div class="bg-grid"></div>
+
+    <div class="case-shell">
+      <header class="case-header">
+        <a href="index.html#projects" class="back-link">← Back to Portfolio</a>
+
+        <div class="case-hero">
+          <div class="eyebrow">AI ASSISTANT • VOICE AUTOMATION • DESKTOP APPLICATION</div>
+          <h1>BANTU — AI VOICE ASSISTANT</h1>
+          <p class="case-summary">
+            A desktop AI voice assistant designed to provide hands-free computer interaction through
+            voice commands and automation.
+          </p>
+        </div>
+      </header>
+
+      <div class="case-layout">
+        <section class="case-panel">
+          <h2>The Challenge</h2>
+          <p>
+            Modern computer workflows often require users to repeatedly interact with applications,
+            search for information, control media, launch programs, and perform system operations
+            manually. The goal was to create a desktop assistant capable of providing a more natural
+            and hands-free interaction experience.
+          </p>
+        </section>
+
+        <section class="case-panel">
+          <h2>The Solution</h2>
+          <p>
+            Built BANTU, a desktop AI voice assistant using Python, PyQt5, Speech Recognition, and
+            automation. The assistant uses wake-word activation to initiate interaction, processes voice
+            commands, executes supported actions, and provides responses through voice and its animated
+            HUD interface.
+          </p>
+        </section>
+      </div>
+
+      <section class="case-panel" style="margin-top: 24px;">
+        <h2>How It Works</h2>
+        <div class="process-steps">
+          <div class="step-item"><strong>01 — Wake Word</strong> BANTU waits for its activation phrase.</div>
+          <div class="step-item"><strong>02 — Voice Input</strong> The user provides a spoken command.</div>
+          <div class="step-item"><strong>03 — Speech Recognition</strong> The spoken input is converted into a command.</div>
+          <div class="step-item"><strong>04 — Command Processing</strong> BANTU determines the requested operation.</div>
+          <div class="step-item"><strong>05 — Action Execution</strong> The appropriate system or web action is executed.</div>
+          <div class="step-item"><strong>06 — Response</strong> The assistant provides a response through the interface and voice.</div>
+        </div>
+      </section>
+
+      <div class="case-layout" style="margin-top: 24px;">
+        <section class="case-panel">
+          <h2>Key Features</h2>
+          <ul>
+            <li>Wake-word activation</li>
+            <li>Voice recognition</li>
+            <li>Text-to-speech</li>
+            <li>System automation</li>
+            <li>Web service control</li>
+            <li>Media control</li>
+            <li>Messaging</li>
+            <li>Application launching</li>
+            <li>File handling</li>
+            <li>Animated HUD</li>
+          </ul>
+        </section>
+
+        <section class="case-panel">
+          <h2>System Architecture</h2>
+          <p>USER → WAKE WORD → SPEECH RECOGNITION → COMMAND PROCESSOR → ACTION ROUTER → SYSTEM / WEB / MEDIA → RESPONSE → TEXT-TO-SPEECH</p>
+        </section>
+      </div>
+
+      <section class="case-panel" style="margin-top: 24px;">
+        <h2>Tech Stack</h2>
+        <div class="tag-list">
+          <span>PYTHON</span>
+          <span>PYQT5</span>
+          <span>SPEECH RECOGNITION</span>
+          <span>TEXT-TO-SPEECH</span>
+          <span>AUTOMATION</span>
+          <span>WEB SERVICES</span>
+        </div>
+      </section>
+
+      <section class="case-panel" style="margin-top: 24px;">
+        <h2>Project Links</h2>
+        <div class="tag-list">
+          <a href="https://github.com/chaitanya337" target="_blank" rel="noreferrer" class="contact-link">GITHUB →</a>
+          <a href="mailto:chaitanyavardhineedi@gmail.com" class="contact-link">EMAIL →</a>
+        </div>
+      </section>
+
+      <section class="showcase-box" style="margin-top: 24px;">
+        <div class="visual"><span class="showcase-label">BANTU HUD SHOWCASE</span></div>
+      </section>
+
+      <div class="case-layout" style="margin-top: 24px;">
+        <a href="case-study-food.html" class="btn primary magnetic">NEXT PROJECT →</a>
+        <a href="index.html#projects" class="btn ghost magnetic">BACK TO PORTFOLIO</a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
